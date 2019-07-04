@@ -1,0 +1,1 @@
+In the bibliomap framework, a theme allows a modification of the interface by keeping the same graphic charter, respecting the names of the files, folders, functions and variables that allow to configure it.
