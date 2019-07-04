@@ -1,1 +1,0 @@
-![ezPAARSE](https://www.ezpaarse.org/assets/img/logo-ezpaarse-small.png)
