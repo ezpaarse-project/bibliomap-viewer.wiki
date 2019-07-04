@@ -6,6 +6,6 @@
 bibliomap-viewer is one of the 3 micro-services that make up Bibliomap.
 
 ## Summary
-+ [What is a theme ?](What-is-a-theme-?.md)
-+ [How to create a new theme ?](How-to-create-a-new-theme-?.md)
-+ [How to install new theme ?](How-to-install-new-theme-?.md)
++ [What is a theme ?](What-is-a-theme-?)
++ [How to create a new theme ?](How-to-create-a-new-theme-?)
++ [How to install new theme ?](How-to-install-new-theme-?)
