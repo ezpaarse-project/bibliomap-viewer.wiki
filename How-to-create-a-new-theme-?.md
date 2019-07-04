@@ -5,7 +5,7 @@ To create a new theme, you must have the following architecture :
   + :page_facing_up: **counter.html.twig**
   + :page_facing_up: **desc_en.html.twig**
   + :page_facing_up: **desc_fr.html.twig**
-  + :page_facing_up: **paramas.html.twig** (optional)
+  + :page_facing_up: **params.html.twig** (optional)
 + :file_folder: **images**: contains theme images
   + :fireworks: **logo.svg**
   + ...
