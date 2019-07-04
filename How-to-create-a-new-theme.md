@@ -1,0 +1,1 @@
+This wiki aims to explain the process of creating and implementing a new theme on Bibliomap
