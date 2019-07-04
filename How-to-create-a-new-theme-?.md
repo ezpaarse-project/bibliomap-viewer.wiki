@@ -1,6 +1,6 @@
 # How to create new theme ?
 
-To create a new theme, you must create 4 folders:
+To create a new theme, you must have the following architecture :
 + :file_folder: **components**: contains theme components
   + :page_facing_up: **counter.html.twig**
   + :page_facing_up: **desc_en.html.twig**
