@@ -15,3 +15,8 @@ To create a new theme, you must have the following architecture :
 + :file_folder: **locale**: contains json file to translate (fr/en)
   + :page_facing_up: **en.json**
   + :page_facing_up: **fr.json**
+
+<p align="center">
+  <a href="https://github.com/ezpaarse-project/bibliomap-viewer/wiki/What-is-a-theme-%3F">:arrow_left: What is a theme ?</a> |
+  <a href="https://github.com/ezpaarse-project/bibliomap-viewer/wiki/How-to-create-a-new-theme-%3F">How to create a new theme ? :arrow_right:</a>
+</p>
