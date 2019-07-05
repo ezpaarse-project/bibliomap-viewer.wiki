@@ -4,8 +4,7 @@ To create a new theme, you must have the following architecture :
 + :file_folder: ***theme-name***: name this folder with your theme's name
   + :file_folder: **components**: contains theme components
     + :page_facing_up: [**counter.html.twig**](#counter.html.twig)
-    + :page_facing_up: [**desc_en.html.twig**](#desc_en.html.twig)
-    + :page_facing_up: [**desc_fr.html.twig**](#desc_fr.html.twig)
+    + :page_facing_up: [**description.html.twig**](#description.html.twig)
     + :page_facing_up: [**params.html.twig**](#params.html.twig) (optional)
   + :file_folder: **images**: contains theme images
     + :fireworks: **logo.svg**
@@ -21,20 +20,14 @@ To create a new theme, you must have the following architecture :
 #### counter.html.twig
 > Folder : components<br />Required: :heavy_check_mark:
 
-#### desc_en.html.twig
-> Folder : components<br />Required: :heavy_check_mark:
-
-#### desc_fr.html.twig
+#### description.html.twig
 > Folder : components<br />Required: :heavy_check_mark:
 
 #### params.html.twig
 > Folder : components<br />Required: :heavy_multiplication_x: (optional content)
 
-#### filter.js
-> Folder : js<br />Required: :heavy_check_mark:
-
-#### legend.js
-> Folder : js<br />Required: :heavy_check_mark:
+#### index.js
+> Folder : *folder root*<br />Required: :heavy_check_mark:
 
 #### en.json
 > Folder : locale<br />Required: :heavy_check_mark:
