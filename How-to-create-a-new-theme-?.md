@@ -9,12 +9,10 @@ To create a new theme, you must have the following architecture :
   + :file_folder: **images**: contains theme images
     + :fireworks: **logo.svg**
     + ...
-  + :file_folder: **js**: contains JavaScript theme file
-    + :page_facing_up: [**filter.js**](#filter.js)
-    + :page_facing_up: [**legend.js**](#legend.js)
   + :file_folder: **locale**: contains json file to translate (fr/en)
     + :page_facing_up: [**en.json**](#en.json)
     + :page_facing_up: [**fr.json**](#fr.json)
+  + :page_facing_up: [**index.js**](#index.js)
 
 ## Files descriptions
 #### counter.html.twig
