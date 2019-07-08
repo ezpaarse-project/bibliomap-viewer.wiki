@@ -3,7 +3,6 @@
 To create a new theme, you must have the following architecture :
 + :file_folder: ***theme-name***: name this folder with your theme's name
   + :file_folder: **components**: contains theme components
-    + :page_facing_up: [**counter.html.twig**](#counter.html.twig)
     + :page_facing_up: [**description.html.twig**](#description.html.twig)
     + :page_facing_up: [**params.html.twig**](#params.html.twig) (optional)
   + :file_folder: **images**: contains theme images
@@ -14,9 +13,7 @@ To create a new theme, you must have the following architecture :
     + :page_facing_up: [**fr.json**](#fr.json)
   + :page_facing_up: [**index.js**](#index.js)
 
-## Files descriptions
-#### counter.html.twig
-> Folder : components<br />Required: :heavy_check_mark:
+## Files descriptions & examples
 
 #### description.html.twig
 > Folder : components<br />Required: :heavy_check_mark:
