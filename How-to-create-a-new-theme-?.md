@@ -23,12 +23,12 @@ Example :
 ```html
 <div class="row">
   <div class="col s6">
-    <a href="http://www.istex.fr/" target="_blank">
+    <a href="http://my-example.com/" target="_blank">
       <img alt="MyExample" src="/themes/{{ entity }}/images/logo.svg">
     </a>
   </div>
   <div class="col s6">
-    <a href="http://www.istex.fr/" target="_blank">
+    <a href="http://my-example.com/" target="_blank">
       <img alt="MyExample" src="/themes/{{ entity }}/images/logo.svg" width="100%">
     </a>
   </div>
