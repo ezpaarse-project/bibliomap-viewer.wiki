@@ -7,12 +7,19 @@ Then at the root of the bibliomap folder, you must create a file **theme.sh** wh
 The content of the theme.sh file is as follows :
 ```shell
 # BBV_INDEX : theme name, corresponding with your theme folder
-export BBV_INDEX=myTheme
+export BBV_INDEX=
 
 # NODE_APP_INSTANCE : theme name, to find it more easily in processes
-export NODE_APP_INSTANCE=myTheme
+export NODE_APP_INSTANCE=
 
 # BBE_EZPAARSE_PREDEF : name of your predefined used in ezPAARSE
+export BBE_EZPAARSE_PREDEF=
+```
+
+Example :
+```shell
+export BBV_INDEX=myTheme
+export NODE_APP_INSTANCE=myTheme
 export BBE_EZPAARSE_PREDEF=00-fr-myPreDef
 ```
 
