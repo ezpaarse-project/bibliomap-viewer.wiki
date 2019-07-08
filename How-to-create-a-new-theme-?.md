@@ -26,10 +26,70 @@ To create a new theme, you must have the following architecture :
 
 This file is the entry-point of your theme, it is whose will configure some of the elements of your themes.
 
-It is composed of **2 functions** and *1 constant*:
-+ **init()**
-+ **label(ec)**
-+ *legendData*
+File's content is the followings:
+```js
+const legendData = [];
+
+function label(ec) {}
+
+function init() {}
+```
+
+Example : 
+```js
+const legendData = [
+  {
+    name: 'Example', // Corresponds to the values returned by ezproxyName
+    color: '#9c126d',
+    link: 'http://my-example.com/',
+    desc: {
+      en: 'Example',
+      fr: 'Exemple',
+    },
+  },
+  // ...
+];
+
+function label(ec) {
+  return ec.ezproxyName; // ec.ezproxyName by default 
+}
+
+function init() {
+  displayTooltip = true; // Enable tooltips displaying
+  filterParameter = true; // Enable filter by editor in parameters menu displaying
+
+  // Initialize total counters
+  initTotalCounter([
+    {
+      name: 'HTML',
+      color: '#d35400',
+    },
+    {
+      name: 'PDF',
+      color: '#c0392b',
+    },
+    // ...
+  ]);
+  
+  // Initizialize total counter in tooltips
+  initCounter([
+    {
+      name: 'HTML',
+      color: '#d35400',
+    },
+    {
+      name: 'PDF',
+      color: '#c0392b',
+    },
+    {
+      name: 'MISC',
+      color: '#f39c12',
+    },
+    // ...
+  ]);
+}
+```
+
 
 ***
 <p align="center">
