@@ -4,13 +4,10 @@ To create a new theme, you must have the following architecture :
 + :file_folder: ***theme-name***: name this folder with your theme's name
   + :file_folder: **components**: contains theme components
     + :page_facing_up: [**description.html.twig**](#description.html.twig)
-    + :page_facing_up: [**params.html.twig**](#params.html.twig) (optional)
+    + :page_facing_up: [**legend.html.twig**](#legend.html.twig)
   + :file_folder: **images**: contains theme images
     + :fireworks: **logo.svg**
     + ...
-  + :file_folder: **locale**: contains json file to translate (fr/en)
-    + :page_facing_up: [**en.json**](#en.json)
-    + :page_facing_up: [**fr.json**](#fr.json)
   + :page_facing_up: [**index.js**](#index.js)
 
 ## Files descriptions & examples
@@ -18,17 +15,11 @@ To create a new theme, you must have the following architecture :
 #### description.html.twig
 > Folder : components<br />Required: :heavy_check_mark:
 
-#### params.html.twig
-> Folder : components<br />Required: :heavy_multiplication_x: (optional content)
+#### legend.html.twig
+> Folder : components<br />Required: :heavy_check_mark:
 
 #### index.js
 > Folder : *folder root*<br />Required: :heavy_check_mark:
-
-#### en.json
-> Folder : locale<br />Required: :heavy_check_mark:
-
-#### fr.json
-> Folder : locale<br />Required: :heavy_check_mark:
 
 <p align="center">
   <a href="https://github.com/ezpaarse-project/bibliomap-viewer/wiki/What-is-a-theme-%3F">:arrow_left: What is a theme ?</a> |
