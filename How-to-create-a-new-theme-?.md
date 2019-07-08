@@ -6,7 +6,7 @@ To create a new theme, you must have the following architecture :
     + :page_facing_up: [**description.html.twig**](#description.html.twig)
     + :page_facing_up: [**legend.html.twig**](#legend.html.twig)
   + :file_folder: **images**: contains theme images
-    + :fireworks: **logo.svg**
+    + :fireworks: [**logo.svg**](#logo.svg)
     + ...
   + :page_facing_up: [**index.js**](#index.js)
 
@@ -17,6 +17,9 @@ To create a new theme, you must have the following architecture :
 
 #### legend.html.twig
 > Folder : components<br />Required: :heavy_check_mark:
+
+#### logo.svg
+> Folder : images<br />Required: :heavy_check_mark:
 
 #### index.js
 > Folder : *folder root*<br />Required: :heavy_check_mark:
